@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:03:39Z",
+  "generated_at": "2026-12-10T22:48:22Z",
   "sources": [
     {
       "id": "online",
@@ -112,7 +112,7 @@
       "url": "https://sub.creamycake.org/v1/css1.json",
       "ok": true,
       "error": null,
-      "bytes": 101014,
+      "bytes": 101019,
       "media_sources": 17,
       "hosts": [
         "11kt.net",
@@ -134,14 +134,14 @@
         "player.mcue.cc",
         "senfun.in",
         "www.7sefun.top",
-        "www.didahd.pro",
+        "www.didahd.xyz",
         "www.dmghg1.com",
         "www.eacg1.com",
         "www.fqdm.cc",
         "www.haixingdmx.com",
         "www.hc34567.com",
         "www.jibi.cc",
-        "www.lmm22.com",
+        "www.lmm21.com",
         "www.mutefun.tv",
         "www.rebozj.pro",
         "www.yinhuadm.xyz",
@@ -186,6 +186,7 @@
     "d1dm.xyz",
     "danmuhd.com",
     "didahd.pro",
+    "didahd.xyz",
     "dilidili.io",
     "dilidili.online",
     "dmfc002.cc",
@@ -213,7 +214,7 @@
     "knvod.com",
     "l-il.cn",
     "libvio.site",
-    "lmm22.com",
+    "lmm21.com",
     "lmm68.com",
     "mayi520.cc",
     "mcue.cc",
@@ -246,8 +247,8 @@
     "youknow.tv",
     "zgacgn.com"
   ],
-  "raw_host_count": 101,
-  "media_root_count": 82,
+  "raw_host_count": 102,
+  "media_root_count": 83,
   "files": [
     "Animeko-DIRECT.plugin",
     "Animeko-PROXY.plugin",
