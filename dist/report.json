@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:48:22Z",
+  "generated_at": "2026-12-11T23:33:19Z",
   "sources": [
     {
       "id": "online",
@@ -112,8 +112,8 @@
       "url": "https://sub.creamycake.org/v1/css1.json",
       "ok": true,
       "error": null,
-      "bytes": 101019,
-      "media_sources": 17,
+      "bytes": 109463,
+      "media_sources": 18,
       "hosts": [
         "11kt.net",
         "ani.girigirilove.com",
@@ -128,12 +128,16 @@
         "girigirilove.com",
         "gitee.com",
         "hanime1.me",
+        "hec-community-online.cdn.bcebos.com",
         "i.loli.net",
+        "ios.mifun.org",
         "m3u8.girigirilove.com",
         "next.xifanacg.com",
         "player.mcue.cc",
         "senfun.in",
+        "ugc.hitv.com",
         "www.7sefun.top",
+        "www.aniwatch.top",
         "www.didahd.xyz",
         "www.dmghg1.com",
         "www.eacg1.com",
@@ -143,6 +147,7 @@
         "www.jibi.cc",
         "www.lmm21.com",
         "www.mutefun.tv",
+        "www.qkacg.top",
         "www.rebozj.pro",
         "www.yinhuadm.xyz",
         "www.youknow.tv"
@@ -176,6 +181,7 @@
     "aiqingyu1314.com",
     "akianime.cc",
     "anime7.top",
+    "aniwatch.top",
     "appmovie.click",
     "b-cdn.net",
     "baimaodm.com",
@@ -229,6 +235,7 @@
     "pekolove.net",
     "pzlyw.com",
     "qdm66.com",
+    "qkacg.top",
     "rebozj.pro",
     "sclgvs.com",
     "senfun.in",
@@ -247,8 +254,8 @@
     "youknow.tv",
     "zgacgn.com"
   ],
-  "raw_host_count": 102,
-  "media_root_count": 83,
+  "raw_host_count": 105,
+  "media_root_count": 85,
   "files": [
     "Animeko-DIRECT.plugin",
     "Animeko-PROXY.plugin",

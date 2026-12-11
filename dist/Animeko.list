@@ -1,7 +1,7 @@
 # Animeko Loon rule list (no policy — choose policy when subscribing)
-# generated_at: 2026-12-10T22:48:22Z
+# generated_at: 2026-12-11T23:33:19Z
 # homepage: https://github.com/beckyeeky/animeko-loon
-# media_roots: 83
+# media_roots: 85
 
 # Animeko / Ani core services
 DOMAIN-SUFFIX,animeko.org
@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,agedm.org
 DOMAIN-SUFFIX,aiqingyu1314.com
 DOMAIN-SUFFIX,akianime.cc
 DOMAIN-SUFFIX,anime7.top
+DOMAIN-SUFFIX,aniwatch.top
 DOMAIN-SUFFIX,appmovie.click
 DOMAIN-SUFFIX,b-cdn.net
 DOMAIN-SUFFIX,baimaodm.com
@@ -83,6 +84,7 @@ DOMAIN-SUFFIX,mxdmp.com
 DOMAIN-SUFFIX,pekolove.net
 DOMAIN-SUFFIX,pzlyw.com
 DOMAIN-SUFFIX,qdm66.com
+DOMAIN-SUFFIX,qkacg.top
 DOMAIN-SUFFIX,rebozj.pro
 DOMAIN-SUFFIX,sclgvs.com
 DOMAIN-SUFFIX,senfun.in

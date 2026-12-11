@@ -10,10 +10,10 @@
 #!type = normal
 
 [Rule]
-# generated_at: 2026-12-10T22:48:22Z
+# generated_at: 2026-12-11T23:33:19Z
 # policy: REJECT
 # sources_ok: 3/3
-# media_roots: 83
+# media_roots: 85
 # iOS 不能按 App 进程分流；播放 CDN 可能不在源 JSON 内。
 
 # Animeko / Ani core services
@@ -43,6 +43,7 @@ DOMAIN-SUFFIX,agedm.org,REJECT
 DOMAIN-SUFFIX,aiqingyu1314.com,REJECT
 DOMAIN-SUFFIX,akianime.cc,REJECT
 DOMAIN-SUFFIX,anime7.top,REJECT
+DOMAIN-SUFFIX,aniwatch.top,REJECT
 DOMAIN-SUFFIX,appmovie.click,REJECT
 DOMAIN-SUFFIX,b-cdn.net,REJECT
 DOMAIN-SUFFIX,baimaodm.com,REJECT
@@ -96,6 +97,7 @@ DOMAIN-SUFFIX,mxdmp.com,REJECT
 DOMAIN-SUFFIX,pekolove.net,REJECT
 DOMAIN-SUFFIX,pzlyw.com,REJECT
 DOMAIN-SUFFIX,qdm66.com,REJECT
+DOMAIN-SUFFIX,qkacg.top,REJECT
 DOMAIN-SUFFIX,rebozj.pro,REJECT
 DOMAIN-SUFFIX,sclgvs.com,REJECT
 DOMAIN-SUFFIX,senfun.in,REJECT
